@@ -99,6 +99,15 @@ Backend:
 npm run build
 ```
 
+## Deployment
+
+CommerceDesk is configured for Vercel deployment:
+
+- the frontend is built from `client/`
+- the REST API is exposed through `api/index.js`
+- `/api/*` routes are handled by the Express app as a serverless function
+- live app: `https://commercedesk.vercel.app`
+
 ## Architecture Notes
 
 - The frontend uses feature folders so pages, services, and local components stay close together.
